@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+/language-identification/Data/Input/
+/language-identification/Data/Validation/
+/polish-pos-tagging/Data/
+/movie-review-sentiment/Data/
